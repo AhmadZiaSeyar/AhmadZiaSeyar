@@ -1,13 +1,14 @@
-[![Ahmad Zia Seyar — Senior Software Engineer in Kabul. Open my interactive portfolio.](./orbit.svg)](https://ahmadziaseyar.github.io/AhmadZiaSeyar/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./orbit-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./orbit.svg">
+  <img width="100%" alt="Ahmad Zia Seyar — Senior Software Engineer · Software Engineering · Big Data · AI/ML/DL/GenAI" src="./orbit.svg">
+</picture>
 
 <p align="center">
-  <a href="https://ahmadziaseyar.github.io/AhmadZiaSeyar/#work"><b>Projects</b></a> &nbsp; · &nbsp;
-  <a href="https://ahmadziaseyar.github.io/AhmadZiaSeyar/#services"><b>Services</b></a> &nbsp; · &nbsp;
-  <a href="https://ahmadziaseyar.github.io/AhmadZiaSeyar/#experience"><b>Experience</b></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/ahmad-zia-seyar-95344b318/"><b>LinkedIn ↗</b></a>
 </p>
 
-I build Java services, mobile apps and data pipelines for logistics and telecom teams. I’m especially interested in how systems handle records that arrive late, twice or out of order.
+I build software for logistics and telecom teams, from web and mobile apps to Java services and data pipelines. I’m also exploring machine learning, deep learning and generative AI.
 
 ### Public projects
 
