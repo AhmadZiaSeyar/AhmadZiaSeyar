@@ -10,14 +10,6 @@
 
 I build software for logistics and telecom teams, from web and mobile apps to Java services and data pipelines. I’m also exploring machine learning, deep learning and generative AI.
 
-### Public projects
-
-| Project | Code |
-| --- | --- |
-| Flat management · React Native, NestJS and Prisma | [Mobile app](https://github.com/AhmadZiaSeyar/flat-management-app) · [API](https://github.com/AhmadZiaSeyar/flat-management-backend) |
-| Multivendor marketplace · Next.js and TypeScript | [Storefront](https://github.com/AhmadZiaSeyar/multivendor-ecommerce) |
-| Task list · React Native and Expo | [Mobile app](https://github.com/AhmadZiaSeyar/React-Native-todo-app) |
-
 <details>
 <summary><b>More about my stack</b></summary>
 
