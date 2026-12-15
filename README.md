@@ -1,34 +1,29 @@
-# Ahmad Zia Seyar
+[![Ahmad Zia Seyar — Senior Software Engineer in Kabul. Open my interactive portfolio.](./orbit.svg)](https://ahmadziaseyar.github.io/AhmadZiaSeyar/)
 
-### Senior Software Engineer | Backend & Distributed Systems | Cloud, Data & AI
+<p align="center">
+  <a href="https://ahmadziaseyar.github.io/AhmadZiaSeyar/#work"><b>Projects</b></a> &nbsp; · &nbsp;
+  <a href="https://ahmadziaseyar.github.io/AhmadZiaSeyar/#services"><b>Services</b></a> &nbsp; · &nbsp;
+  <a href="https://ahmadziaseyar.github.io/AhmadZiaSeyar/#experience"><b>Experience</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/ahmad-zia-seyar-95344b318/"><b>LinkedIn ↗</b></a>
+</p>
 
-I build scalable, secure, and maintainable software systems, with a focus on backend engineering, distributed architectures, and data-intensive applications.
+I build Java services, mobile apps and data pipelines for logistics and telecom teams. I’m especially interested in how systems handle records that arrive late, twice or out of order.
 
-My work spans enterprise applications, event-driven microservices, full-stack platforms, telecom systems, and data engineering. I'm also exploring applied artificial intelligence and machine learning.
+### Public projects
 
-### Technical Expertise
+| Project | Code |
+| --- | --- |
+| Flat management · React Native, NestJS and Prisma | [Mobile app](https://github.com/AhmadZiaSeyar/flat-management-app) · [API](https://github.com/AhmadZiaSeyar/flat-management-backend) |
+| Multivendor marketplace · Next.js and TypeScript | [Storefront](https://github.com/AhmadZiaSeyar/multivendor-ecommerce) |
+| Task list · React Native and Expo | [Mobile app](https://github.com/AhmadZiaSeyar/React-Native-todo-app) |
 
-**Backend:** Java, Spring Boot, NestJS, Node.js, Laravel, ASP.NET Core  
-**Frontend:** TypeScript, React, Next.js, Angular  
-**Data:** PostgreSQL, MySQL, Kafka, Spark, Hadoop, Trino, Iceberg  
-**Cloud & DevOps:** Docker, Kubernetes, AWS, Terraform, CI/CD  
-**AI & ML:** Python, NumPy, Pandas, scikit-learn, RAG, AI Agents
+<details>
+<summary><b>More about my stack</b></summary>
 
-### Engineering Interests
+- **Backend** — Java, Spring Boot, Kafka, NestJS, Laravel, ASP.NET Core
+- **Web and mobile** — TypeScript, React, Next.js, Angular, Flutter, React Native
+- **Data** — PostgreSQL, MySQL, Spark, Hadoop, Trino, Iceberg
+- **Infrastructure and testing** — AWS, Docker, Kubernetes, Terraform, JUnit, Mockito, Cucumber
+- **AI and machine learning studies** — Python, NumPy, pandas, scikit-learn, RAG, MCP
 
-- Distributed systems and microservices
-- Event-driven architecture and data streaming
-- Cloud-native infrastructure and platform engineering
-- Software architecture, security, and automated testing
-- Applied machine learning and intelligent applications
-
-### Featured Work
-
-Explore my pinned repositories for software architecture, backend systems, data engineering, and AI projects.
-
-### Connect
-
-- Portfolio: [Add your website]
-- LinkedIn: [Add your LinkedIn URL]
-
-Based in Afghanistan | Building for a global audience
+</details>
